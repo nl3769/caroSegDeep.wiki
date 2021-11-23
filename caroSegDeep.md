@@ -20,9 +20,9 @@ To detect the far wall, click midway between the _LI_ and _MA_ boundaries on the
 2. second click: right border of the _ROI_ (click midway distance between the _LI_ and _MA_ interface)
 3. third click: point between the left border of the _ROI_ and the left border of the image (click midway distance between the _LI_ and _MA_ interface)
 4. fourth click: point between the right border of the _ROI_ and the right border of the image (click midway distance between the _LI_ and _MA_ interface)
-5. you can add as many points as you want to shape the curve, and spline is interpolated between those points.
+5. you can add as many points as you want to shape the curve, cubic spline interpolation is used to adjust the curve. 
 
-An example is visible on the figure below.
+The _ROI_ is contained between the two vertical red lines and the algorithm segments the _CCA_ between the two vertical bleu lines. This allows to segment a narrow region. You have to ensure yourself this condition. An example is visible on the figure below.
 
 ![Manual detection of the far wall of the CCA](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/FW_detection_explanation_width_enought.jpg)
 

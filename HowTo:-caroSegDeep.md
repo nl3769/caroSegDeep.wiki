@@ -10,11 +10,13 @@ All parameters are sets in the folder _**parameters**_:
 * _**parameters/set_parameters_training_template.py**_ parameter to train the neural network.
 
 # How to train a model?
-To run the training, you first have to download the dataset using `shell TODO`. The dataset is named _CUBS.h5_ and is stored in **_caroSegDeep/EXAMPLE/DATA/DATASET_**.
+To run the training, you first have to download the dataset using `shell TODO`. The dataset is named _CUBS.h5_ and is stored in:
+**_caroSegDeep/EXAMPLE/DATA/DATASET_**.
 
 # How to segment the _CCA_?
 
-First, if you do not train the model, a pretrained one is available by running the following command: `shell TODO`. The pretrained model is named _wall.h5_ and is stored in **_caroSegDeep/EXAMPLE/DATA/TRAINED_MODEL_**.
+First, if you do not train the model, a pretrained one is available by running the following command: `shell TODO`. The pretrained model is named _wall.h5_ and is stored in: 
+**_caroSegDeep/EXAMPLE/DATA/TRAINED_MODEL_**.
 Then modify the file _**parameters/set_parameters_training_template.py**_ in order to match with your directory and run `sh run_training.sh`.
 
 The training results is saved in **_caroSegDeep/EXAMPLE/RESULTS/TRAINING_**
@@ -35,4 +37,5 @@ The _ROI_ is contained between the two vertical red lines and the algorithm segm
 
 ![Manual detection of the far wall of the CCA](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/FW_detection_explanation_width_enought.jpg)
 
-Then the algorithm stores the segmentation result in **_.txt_** format for both _LI_ and _MA_ interface two different files. It also saves the image with the segmentation results as shown in the figure below. The results are stored in **_caroSegDeep/EXAMPLE/RESULTS/PREDICTION_RESULTS_**
+Then the algorithm stores the segmentation result in **_.txt_** format for both _LI_ and _MA_ interface two different files. It also saves the image with the segmentation results as shown in the figure below. The results are stored in:
+ **_caroSegDeep/EXAMPLE/RESULTS/PREDICTION_RESULTS_**

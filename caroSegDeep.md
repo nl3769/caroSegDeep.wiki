@@ -5,12 +5,16 @@ This git provides the necessary to:
 * train a model
 * segment the intima-media complex using a manual homemade interface to detect the far wall
 
+All parameters are sets in the folder _**parameters**_:
+* _**parameters/set_parameters_inference_template.py**_: parameters to segment the image
+* _**parameters/set_parameters_training_template.py**_ parameter to train the neural network
+
 # How to train a model?
 TODO
 
 # How to segment the _CCA_?
 
-To launch segmentation, run `sh run_segmentation.sh`. The code will segment all images in the folder `caroSegDeep/EXAMPLE/DATA/IMAGES`. For each image, the user has to manually detect the far wall of the _CCA_. It is a homemade interface, the following command are listed above:
+To launch the segmentation, run `sh run_segmentation.sh`. The code will segment all images in the folder _**caroSegDeep/EXAMPLE/DATA/IMAGES**_. For each image, the user has to manually detect the far wall of the _CCA_. It is a homemade interface, the following command are listed above:
 * _left click:_ set a point
 * _ctrl+left click:_ leave the graphical interface
 * _scroll click:_ reset
@@ -25,4 +29,6 @@ To detect the far wall, click midway between the _LI_ and _MA_ boundaries on the
 The _ROI_ is contained between the two vertical red lines and the algorithm segments the _CCA_ between the two vertical bleu lines. This allows to segment a narrow region. You have to ensure yourself this condition. An example is visible on the figure below.
 
 ![Manual detection of the far wall of the CCA](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/FW_detection_explanation_width_enought.jpg)
+
+Then the algorithm stores the segmentation result in **_.txt_** format for both _LI_ and _MA_ interface two different files. 
 

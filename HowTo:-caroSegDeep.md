@@ -21,7 +21,9 @@ Then modify the file _**parameters/set_parameters_training_template.py**_ in ord
 
 The training results is saved in **_caroSegDeep/EXAMPLE/RESULTS/TRAINING_**
 
-To launch the segmentation, run `sh run_segmentation.sh`. The code will segment all images in the folder _**caroSegDeep/EXAMPLE/DATA/IMAGES**_. For each image, the user has to manually detect the far wall of the _CCA_. It is a homemade interface, the commands are listed below:
+To launch the segmentation, run `sh run_segmentation.sh`. The code will segment all images in the folder:
+ _**caroSegDeep/EXAMPLE/DATA/IMAGES**_. 
+For each image, the user has to manually detect the far wall of the _CCA_. It is a homemade interface, the commands are listed below:
 * _left click:_ set a point ;
 * _ctrl+left click:_ leave the graphical interface ;
 * _scroll click:_ reset.

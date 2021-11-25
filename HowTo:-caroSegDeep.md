@@ -2,12 +2,19 @@
 
 The presented GIT is a demonstration of the developed algorithm. It uses a convolutional neural network (_CNN_) named Dilated U-net, which aims to segment the intima-media complex (_IMC_) of the common carotid artery (_CCA_). 
 It provides the necessary to:
+* generate the dataset ;
 * train a model ;
 * segment the _IMC_ using a manual homemade interface to detect the far wall.
 
 All parameters are sets in the folder _**parameters**_:
 * _**parameters/set_parameters_inference_template.py**_: parameters to segment the image ;
 * _**parameters/set_parameters_training_template.py**_ parameter to train the neural network.
+
+# How to generate the dataset
+You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree, and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. 
+The next step is to generate the dataset stored in _.h5_ file. To do that, fill in the variables according to your path tree in:
+**_SEGMENTATION/parameters/set_parameters_dataset_template.py_** 
+Then run **_RUN/run_dataset.sh_**. The size of the generated .h5 is 24.4Go.
 
 # How to train a model?
 To run the training, you first have to download the dataset using `shell TODO`. The dataset is named _CUBS.h5_ and is stored in:

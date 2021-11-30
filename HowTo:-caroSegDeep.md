@@ -13,7 +13,7 @@ All parameters are sets in the folder _**parameters**_:
 
 # How to generate the dataset
 You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. 
-The next step is to generate the dataset stored in _.h5_ file. To do that, fill in the variables according to your path tree in:
+The next step is to generate the dataset that will be stored in _.h5_ file. To do that, fill in the variables according to your path tree in:
 **_SEGMENTATION/parameters/set_parameters_dataset_template.py_** 
 Then run **_RUN/run_dataset.sh_**. The size of the generated .h5 is 24.4Go.
 

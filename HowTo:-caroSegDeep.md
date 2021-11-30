@@ -7,6 +7,7 @@ It provides the necessary to:
 * segment the _IMC_ using a manual homemade interface to detect the far wall.
 
 All parameters are sets in the folder _**parameters**_:
+* _**parameters/set_parameters_dataset_template.py**_: parameters to generate the dataset ;
 * _**parameters/set_parameters_inference_template.py**_: parameters to segment the image ;
 * _**parameters/set_parameters_training_template.py**_ parameter to train the neural network.
 

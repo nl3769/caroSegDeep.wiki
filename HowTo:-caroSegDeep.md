@@ -23,20 +23,21 @@ A file named _environment.yml_ is provided to install all the used librairies. F
 
 To use the shell in folder **_RUN/_**, linux users should add thoses lines in their _.bashrc_:
 
-```# >>> conda initialize >>>```
-```# !! Contents within this block are managed by 'conda init' !!```
-```__conda_setup="$('/home/laine/anaconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"```
-```if [ $? -eq 0 ]; then```
-    ```eval "$__conda_setup"```
-```else```
-    ```if [ -f "/home/laine/anaconda3/etc/profile.d/conda.sh" ]; then```
-        ```. "/home/laine/anaconda3/profile.d/conda.sh"```
-    ```else```
-        ```export PATH="/home/laine/anaconda3/bin/:$PATH"```
-    ```fi```
-```fi```
-```unset __conda_setup```
-```# <<< conda initialize <<<```
+`# >>> conda initialize >>>  `
+`# !! Contents within this block are managed by 'conda init' !!  `
+`__conda_setup="$('/home/laine/anaconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"`
+`if [ $? -eq 0 ]; then`
+    `eval "$__conda_setup"`
+`else`
+    `if [ -f "/home/laine/anaconda3/etc/profile.d/conda.sh" ]; then`
+        `. "/home/laine/anaconda3/profile.d/conda.sh"`
+    `else`
+        `export PATH="/home/laine/anaconda3/bin/:$PATH"`
+    `fi`
+`fi`
+`unset __conda_setup`
+`# <<< conda initialize <<<`
+
 
 
 # How to generate the dataset

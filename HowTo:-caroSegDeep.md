@@ -100,3 +100,5 @@ Then the algorithm stores the segmentation result in **_.txt_** format for both 
 
 
 # Evaluation
+
+TODO

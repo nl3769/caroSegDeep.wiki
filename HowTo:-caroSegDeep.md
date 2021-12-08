@@ -97,3 +97,6 @@ Then the algorithm stores the segmentation result in **_.txt_** format for both 
  **_caroSegDeep/EXAMPLE/RESULTS/PREDICTION_RESULTS_**
 
 ![Result example](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/clin_0006_R.jpg)
+
+
+# Evaluation

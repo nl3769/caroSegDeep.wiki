@@ -67,8 +67,8 @@ The far wall detection and the _IMC_ segmentation are done separately in order t
 1. RUN/run_FW_detection.sh
 2. RUN/run_IMC_segmentation.sh
 
-The parameters are common for both codes, thus fill in according to your path three in:\
-**_caroSegDeep/SEGMENTATION/parameters/set_parameters_inference_template.py_**.\
+The parameters are common for both codes, thus fill in according to your path three in:  
+**_caroSegDeep/SEGMENTATION/parameters/set_parameters_inference_template.py_**.  
 
 The way to use them is described above. \
 

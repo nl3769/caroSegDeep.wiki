@@ -56,13 +56,18 @@ Then run **_RUN/run_dataset.sh_**. The size of the generated datasets are 24.4Go
 # How to train a model?
 
 To run the training, you need the generated dataset named _CUBS_wall.h5_ and _CUBS_far_wall.h5_. In the proposed folder arrangement, they are stored in **_caroSegDeep/EXAMPLE/DATA/DATASET_**.\
+  
 As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** fro _IMC_ segmentation.\ 
   
 Once parameters are filled in, change the working directory  in _RUN/run_training_far_wall.sh_ and _RUN/run_training_IMC.sh_ and run them using bash:\
 `bash _RUN/run_training_far_wall.sh_`\
 `bash _RUN/run_training_IMC.sh_`\
 
-# How to segment the _IMC_?
+# Inference
+
+## How to detect the far wall?
+The far wall detection
+## How to segment the _IMC_?
 
 First, if you do not train the model, a pretrained one is available by running the following command: `shell TODO`. The pretrained model is named _wall.h5_ and is stored in: 
 **_caroSegDeep/EXAMPLE/DATA/TRAINED_MODEL_**.

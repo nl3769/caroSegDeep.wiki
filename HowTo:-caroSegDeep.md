@@ -6,7 +6,7 @@ It provides the necessary to:
 * train a model for far wall detection;
 * train a model for IMC segmentation;
 * far wall detection
-* _IMC_ segmentation by using a manual homemade interface to detect the far wall ou by using predicted far wall position.
+* _IMC_ segmentation by using a manual homemade interface to detect the far wall ou by using predicted far wall position.  
 
 All parameters are set in the folder _**parameters**_:
 * _**CREATE_REFERENCES_CUBS/set_parameters.m**_: parameters to interpolate images from control points;
@@ -17,11 +17,11 @@ All parameters are set in the folder _**parameters**_:
 
 # Prerequisites
 
-A file named _environment.yml_ is provided to install all the used librairies. For linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:
+A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:  
 `conda env create --file envname.yml.
 
 
-To use the shell in folder **_RUN/_**, linux users should add thoses lines in their _.bashrc_:
+To use the shell in folder **_RUN/_**, linux users should add thoses lines in your _.bashrc_:
 
 `# >>> conda initialize >>>`  
 `# !! Contents within this block are managed by 'conda init' !!`  
@@ -41,12 +41,12 @@ To use the shell in folder **_RUN/_**, linux users should add thoses lines in th
 
 
 # How to generate the dataset
-You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. An example is visible below:
+
+You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. An example is visible below:  
 
 ![Interpolation result example](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg)
- 
-The next step is to generate the dataset that will be stored in _.h5_ file. To do that, fill in the variables according to your path tree in:
-**_SEGMENTATION/parameters/set_parameters_dataset_template.py_** 
+
+Two datasets are needed to train both models _i_) far wall detection_ii_) _IMC_ segmentation. Those datasets will be stored in _.h5_ file name _CUBS_wall.h5_ and _CUBS_far_wall.h5_. To do that, fill in the variables according to your path tree in: **_SEGMENTATION/parameters/set_parameters_dataset_template.py_**.  
 Then run **_RUN/run_dataset.sh_**. The size of the generated .h5 is 24.4Go.
 
 # How to train a model?

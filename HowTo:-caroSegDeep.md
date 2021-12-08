@@ -3,13 +3,22 @@
 The presented GIT is a demonstration of the developed algorithm. It uses a convolutional neural network (_CNN_) named Dilated U-net, which aims to segment the intima-media complex (_IMC_) of the common carotid artery (_CCA_). 
 It provides the necessary to:
 * generate the dataset;
-* train a model;
-* segment the _IMC_ using a manual homemade interface to detect the far wall.
+* train a model for far wall detection;
+* train a model for IMC segmentation;
+* far wall detection
+* _IMC_ segmentation by using a manual homemade interface to detect the far wall ou by using predicted far wall position.
 
-All parameters are sets in the folder _**parameters**_:
-* _**parameters/set_parameters_dataset_template.py**_: parameters to generate the dataset;
-* _**parameters/set_parameters_inference_template.py**_: parameters to segment the image;
-* _**parameters/set_parameters_training_template.py**_ parameter to train the neural network.
+All parameters are set in the folder _**parameters**_:
+* _**CREATE_REFERENCES_CUBS/set_parameters.m**_: parameters to interpolate images from control points;
+* _**SEGMENTATION/parameters/set_parameters_dataset_template.py**_: parameters to generate the dataset;
+* _**SEGMENTATION/parameters/set_parameters_inference_template.py**_: parameters to segment the image;
+* _**SEGMENTATION/set_parameters_caro_seg_deep_training_template.py**_ parameter to train the neural network for _IMC_ segmentation;
+* _**SEGMENTATION/set_parameters_far_wall_training_template.py**_ parameter to train the neural network for far wall detection.
+
+# Prerequisites
+
+A file named _environment.yml_ is provided to install all the used librairies. For linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:
+`conda env create --file envname.yml`
 
 # How to generate the dataset
 You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. An example is visible below:

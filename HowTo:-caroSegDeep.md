@@ -40,11 +40,13 @@ To use the shell in folder **_RUN/_**, linux users should add thoses lines in yo
 
 
 
-# How to generate the dataset
+# How to create the annoation
 
 You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. An example is visible below:  
 
 ![Interpolation result example](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg)
+
+# How to create the datasets
 
 Two datasets are needed to train both models _i_) far wall detection_ii_) _IMC_ segmentation. Those datasets will be stored in _.h5_ file name _CUBS_wall.h5_ and _CUBS_far_wall.h5_. To do that, fill in the variables according to your path tree in: **_SEGMENTATION/parameters/set_parameters_dataset_template.py_**.  
 Then run **_RUN/run_dataset.sh_**. The size of the generated .h5 is 24.4Go.

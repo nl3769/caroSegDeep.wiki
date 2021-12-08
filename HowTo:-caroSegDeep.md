@@ -63,17 +63,19 @@ Once parameters are filled in, change the working directory  in _RUN/run_trainin
 `bash _RUN/run_training_IMC.sh_`\
 
 # Inference
-The far wall detection and the _IMC_ segmentation are done separately in order to analyze them easily. Thus two different scripts are used: \
+The far wall detection and the _IMC_ segmentation are done separately in order to analyze them easily. Thus two different scripts are used:  
 1. RUN/run_FW_detection.sh
 2. RUN/run_IMC_segmentation.sh
 
 The parameters are common for both codes, thus fill in according to your path three in:  
 **_caroSegDeep/SEGMENTATION/parameters/set_parameters_inference_template.py_**.  
 
-The way to use them is described above. \
+The way to use them is described above.  
 
 ## How to detect the far wall?
-You first have to fill the parameters  
+To run the far wall detection, modify the working directory in _**RUN/run_IMC_segmentation.sh**_ and enter in a terminal:\
+`bash RUN/run_IMC_segmentation.sh`
+
 ## How to segment the _IMC_?
 
 First, if you do not train the model, a pretrained one is available by running the following command: `shell TODO`. The pretrained model is named _wall.h5_ and is stored in: 

@@ -74,12 +74,20 @@ The way to use them is described above.
 
 ## How to detect the far wall?
 To run the far wall detection, modify the working directory in _**RUN/run_IMC_segmentation.sh**_ and enter in a terminal:\
-`bash RUN/run_IMC_segmentation.sh`
+`bash RUN/run_IMC_segmentation.sh`\
+
+The script use the previous trained model named _CUBS_far_wall.h5_. If you do not train the model, you can download a pretrained one on the efollowing link: ADDLINK  and copy it in **_EXAMPLE/TRAINED_MODEL_**.
+Two results are saved:\
+1. **_EXAMPLE/RESULTS/INFERENCE/FAR_WALL_DETECTION_**: far wall detection position, saved in .txt file;
+2.  **_EXAMPLE/RESULTS/INFERENCE/IMAGES_FW_**: images on which the far wall detection is superimposed.
+
 
 ## How to segment the _IMC_?
 
-First, if you do not train the model, a pretrained one is available by running the following command: `shell TODO`. The pretrained model is named _wall.h5_ and is stored in: 
-**_caroSegDeep/EXAMPLE/DATA/TRAINED_MODEL_**.
+Two modes are proposed to segment the _IMC_ _i_) a semi-automatic method which means that a homemade GUI is used to detect the far wall _ii_) a fully automatic method which means that results of the far wall detection is used to initialize the _IMC_ segmentation and if the far wall prediction doesn't exist in the searching directory then the homemade GUI is used.
+  
+The script use the previous trained model named _CUBS_wall.h5_. If you do not train the model, you can download a pretrained one on the  following link: ADDLINK and copy it in **_EXAMPLE/TRAINED_MODEL_**
+
 Then modify the file _**parameters/set_parameters_training_template.py**_ in order to match with your directory and run `sh run_training.sh`.
 
 The training results is saved in **_caroSegDeep/EXAMPLE/RESULTS/TRAINING_**

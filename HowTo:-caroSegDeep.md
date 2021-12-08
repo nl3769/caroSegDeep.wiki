@@ -64,6 +64,11 @@ Once parameters are filled in, change the working directory  in _RUN/run_trainin
 `bash _RUN/run_training_IMC.sh_`\
 
 # Inference
+The far wall detection and the _IMC_ segmentation are done separately in order to analyze them easily. Thus two different scripts are used: \
+1. RUN/run_FW_detection.sh
+2. RUN/run_IMC_segmentation.sh
+
+The way to use them is described above. \
 
 ## How to detect the far wall?
 The far wall detection

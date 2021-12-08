@@ -17,11 +17,11 @@ All parameters are set in the folder _**parameters**_:
 
 # Prerequisites
 
-A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:  
+A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:\
 `conda env create --file envname.yml.
+That would install a conda environment named _caroSegDeep_. To activate it, open a terminal and enter conda activate _caroSegDeep_.\ 
 
-
-To use the shell in folder **_RUN/_**, linux users should add thoses lines in your _.bashrc_:
+To be able to run the provided script located in folder **_RUN/_**, Linux users should add thoses lines in your _.bashrc_:
 
 `# >>> conda initialize >>>`  
 `# !! Contents within this block are managed by 'conda init' !!`  
@@ -37,7 +37,6 @@ To use the shell in folder **_RUN/_**, linux users should add thoses lines in yo
 `fi`  
 `unset __conda_setup`  
 `# <<< conda initialize <<<`  
-
 
 
 # How to create the annotation
@@ -68,10 +67,13 @@ The far wall detection and the _IMC_ segmentation are done separately in order t
 1. RUN/run_FW_detection.sh
 2. RUN/run_IMC_segmentation.sh
 
+The parameters are common for both codes, thus fill in according to your path three in:\
+**_caroSegDeep/SEGMENTATION/parameters/set_parameters_inference_template.py_**.\
+
 The way to use them is described above. \
 
 ## How to detect the far wall?
-The far wall detection
+You first have to fill the parameters  
 ## How to segment the _IMC_?
 
 First, if you do not train the model, a pretrained one is available by running the following command: `shell TODO`. The pretrained model is named _wall.h5_ and is stored in: 

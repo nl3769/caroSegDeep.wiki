@@ -45,7 +45,7 @@ To be able to run the provided script located in folder **_RUN/_**, Linux users 
 You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. An example is visible below:  
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg">
+  <img width="600" height="450" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg">
 </p>
 
 You can easily change the way to interpolate the control point in the class _`CREATE_REFERENCES_CUBS/interpolation.m`_, _makima_ and _pchip_ have been implemented. 
@@ -117,7 +117,7 @@ Then the algorithm stores the segmentation result in **_.txt_** format for both 
  **_caroSegDeep/EXAMPLE/RESULTS/PREDICTION_RESULTS_**
 
 <p align="center">
-  <img width="460" height="300" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/clin_0006_R.jpg">
+  <img width="600" height="450" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/clin_0006_R.jpg">
 </p>
 
 # Evaluation

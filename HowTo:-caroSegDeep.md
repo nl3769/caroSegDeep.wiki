@@ -48,8 +48,6 @@ You must download the CUBS database using the following link: **_TODO_**. Then g
   <img width="460" height="300" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg">
 </p>
 
-![Interpolation result example](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg)
-
 You can easily change the way to interpolate the control point in the class _`CREATE_REFERENCES_CUBS/interpolation.m`_, _makima_ and _pchip_ have been implemented. 
 
 # How to create the datasets
@@ -118,8 +116,9 @@ The _ROI_ is contained between the two vertical red lines and the algorithm segm
 Then the algorithm stores the segmentation result in **_.txt_** format for both _LI_ and _MA_ interface two different files. It also saves the image with the segmentation results as shown in the figure below. The results are stored in:
  **_caroSegDeep/EXAMPLE/RESULTS/PREDICTION_RESULTS_**
 
-![Result example](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/clin_0006_R.jpg)
-
+<p align="center">
+  <img width="460" height="300" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/clin_0006_R.jpg">
+</p>
 
 # Evaluation
 

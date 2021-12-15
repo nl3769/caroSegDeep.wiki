@@ -6,7 +6,8 @@ It provides the necessary to:
 * train a model for far wall detection;
 * train a model for IMC segmentation;
 * far wall detection
-* _IMC_ segmentation by using a manual homemade interface to detect the far wall ou by using predicted far wall position.  
+* _IMC_ segmentation by using a manual homemade interface to detect the far wall ou by using predicted far wall position;
+* segmentation evaluation.  
 
 All parameters are set in the folder _**parameters**_:
 * _**CREATE_REFERENCES_CUBS/set_parameters.m**_: parameters to interpolate images from control points;
@@ -17,7 +18,7 @@ All parameters are set in the folder _**parameters**_:
 
 # Prerequisites
 
-A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:\
+A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda, then move into the folder containing the _environment.yml_ file and run:\
 `conda env create --file envname.yml.
 That would install a conda environment named _caroSegDeep_. To activate it, open a terminal and enter conda activate _caroSegDeep_.\ 
 

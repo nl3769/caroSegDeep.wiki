@@ -111,7 +111,9 @@ To detect the far wall, a minimum of four clicks is required:
 
 The _ROI_ is contained between the two vertical red lines and the algorithm segments the _CCA_ between the two vertical blue lines. This allows you to segment a narrow region, this condition is ensured by yourself. An example is visible in the figure below.
 
-![Manual detection of the far wall of the CCA](https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/FW_detection_explanation_width_enought.jpg)
+<p align="center">
+  <img width="600" height="450" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/FW_detection_explanation_width_enought.jpg">
+</p>
 
 Then the algorithm stores the segmentation result in **_.txt_** format for both _LI_ and _MA_ interface two different files. It also saves the image with the segmentation results as shown in the figure below. The results are stored in:
  **_caroSegDeep/EXAMPLE/RESULTS/PREDICTION_RESULTS_**

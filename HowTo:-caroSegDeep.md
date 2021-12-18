@@ -1,7 +1,6 @@
 # Overview
 
-The presented GIT is a demonstration of the developed algorithm. It uses a convolutional neural network (_CNN_) named Dilated U-net, which aims to segment the intima-media complex (_IMC_) of the common carotid artery (_CCA_). 
-It provides the necessary to:
+The presented GIT is a demonstration of the developed algorithm and can be used as a public a benchmark. It uses a convolutional neural network (_CNN_) named Dilated U-net, which aims to segment the intima-media complex (_IMC_) of the common carotid artery (_CCA_). Any advanced user can easily add their own architectures for training and evaluation. The repository provides:
 * generate the dataset;
 * train a model for far wall detection;
 * train a model for IMC segmentation;
@@ -18,11 +17,11 @@ All parameters are set in the folder _**parameters**_:
 
 # Prerequisites
 
-A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda, then move into the folder containing the _environment.yml_ file and run:\
+A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:\
 `conda env create --file envname.yml.
 That would install a conda environment named _caroSegDeep_. To activate it, open a terminal and enter conda activate _caroSegDeep_.\ 
 
-To be able to run the provided script located in folder **_RUN/_**, Linux users should add thoses lines in your _.bashrc_:
+To run the provided script located in folder **_RUN/_**, Linux users should add thoses lines in their _.bashrc_:
 
 `# >>> conda initialize >>>`  
 `# !! Contents within this block are managed by 'conda init' !!`  
@@ -48,27 +47,28 @@ You must download the CUBS database using the following link: **_TODO_**. Then g
   <img width="600" height="450" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg">
 </p>
 
-You can easily change the way to interpolate the control point in the class _`CREATE_REFERENCES_CUBS/interpolation.m`_, _makima_ and _pchip_ have been implemented. 
+You can easily change the interpolation method in the class _`CREATE_REFERENCES_CUBS/interpolation.m`_, _makima_ and _pchip_ have already been implemented. 
 
 # How to create the datasets
 
 Two datasets are needed to train both models _i_) far wall detection_ii_) _IMC_ segmentation. Those datasets will be stored in _.h5_ file name _CUBS_wall.h5_ and _CUBS_far_wall.h5_. To do that, fill in the variables according to your path tree in: **_SEGMENTATION/parameters/set_parameters_dataset_template.py_**.  
 Then run **_RUN/run_dataset.sh_**. The size of the generated datasets are 24.4Go (for _IMC_ segmentation) and 8.1Go (for far wall detection).
 
-# How to train a model?
+# How to train the models?
 
 To run the training, you need the generated dataset named _CUBS_wall.h5_ and _CUBS_far_wall.h5_. In the proposed folder arrangement, they are stored in **_caroSegDeep/EXAMPLE/DATA/DATASET_**.\
   
-As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** fro _IMC_ segmentation.\ 
+As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** for _IMC_ segmentation.\ 
   
-Once parameters are filled in, change the working directory  in _RUN/run_training_far_wall.sh_ and _RUN/run_training_IMC.sh_ and run them using bash:\
+Once parameters are filled in, change the working directory, run:\
 `bash _RUN/run_training_far_wall.sh_`\
 `bash _RUN/run_training_IMC.sh_`\
 
 # Inference
-The far wall detection and the _IMC_ segmentation are done separately in order to analyze them easily. Thus two different scripts are used:  
+The far wall detection and the _IMC_ segmentation are done separately. You can easily merge them to give the method fully automatic, nevertheless, the analysis would be more difficult. Thus two different scripts are used:  
 1. RUN/run_FW_detection.sh
 2. RUN/run_IMC_segmentation.sh
+
 
 The parameters are common for both codes, thus fill in according to your path three in:  
 **_caroSegDeep/SEGMENTATION/parameters/set_parameters_inference_template.py_**.  

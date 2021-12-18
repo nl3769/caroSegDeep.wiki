@@ -19,7 +19,8 @@ All parameters are set in:
 
 A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:  
 `conda env create --file envname.yml`  
-That would install a conda environment named _caroSegDeep_. To activate it, open a terminal and enter conda activate _caroSegDeep_.  
+That would install a conda environment named _caroSegDeep_. To activate it, open a terminal and enter:  
+`conda activate _caroSegDeep`  
 
 To run the provided scripts in **_RUN/_**, Linux users should add thoses lines in their _.bashrc_:
 

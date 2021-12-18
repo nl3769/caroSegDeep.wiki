@@ -8,7 +8,7 @@ The presented GIT is a demonstration of the developed algorithm and can be used 
 * _IMC_ segmentation by using a manual homemade interface to detect the far wall ou by using predicted far wall position;
 * segmentation evaluation.  
 
-All parameters are set in the folder _**parameters**_:
+All parameters are set in:
 * _**CREATE_REFERENCES_CUBS/set_parameters.m**_: parameters to interpolate images from control points;
 * _**SEGMENTATION/parameters/set_parameters_dataset_template.py**_: parameters to generate the dataset;
 * _**SEGMENTATION/parameters/set_parameters_inference_template.py**_: parameters to segment the image;

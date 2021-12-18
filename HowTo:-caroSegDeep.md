@@ -42,7 +42,9 @@ To run the provided scripts in **_RUN/_**, Linux users should add thoses lines i
 
 # How to create the annotation
 
-You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run **_RUN/run_annotation.m_**. This code interpolates experts' control points and saves information according to **_set_parameters_**. An example is visible below:  
+You must download the CUBS database using the following link: **_TODO_**. Then go to **_CREATE_REFERENCES_CUBS/set_parameters_** and fill in the variables according to your path tree and run:  
+`bash RUN/run_create_references.sh`  
+This code interpolates experts' control points and saves information according to **_set_parameters_**. An example is visible below:  
 
 <p align="center">
   <img width="600" height="450" src="https://github.com/nl3769/caroSegDeep/blob/master/.IMAGE_WIKI/interpolation_sample.jpg">

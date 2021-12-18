@@ -63,7 +63,7 @@ To run the training, you need the generated dataset named _CUBS_wall.h5_ and _CU
   
 As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** for _IMC_ segmentation.  
   
-Once parameters are filled in, change the working directory, run: 
+Once parameters are filled in, change the working directory and run: 
 1. `bash RUN/run_training_far_wall.sh`
 2. `bash RUN/run_training_IMC.sh`
 

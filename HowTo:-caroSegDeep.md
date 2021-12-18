@@ -92,7 +92,7 @@ Two results are saved:
 
 Two modes are proposed to segment the _IMC_ _i_) a semi-automatic method which means that a homemade GUI is used to detect the far wall _ii_) a fully automatic method which means that results of the far wall detection is used to initialize the _IMC_ segmentation and if the far wall prediction doesn't exist in the searching directory then the homemade GUI is used.
   
-The script use the previous trained model named _CUBS_wall.h5_. If you do not train the model, you can download a pretrained one on the  following link: ADDLINK and copy it in **_EXAMPLE/TRAINED_MODEL_**
+The script use the previous trained model named _CUBS_wall.h5_. If you do not train the model, you can download a pretrained one on the  following link: _https://www.dropbox.com/s/54z21vfm1lmqiyq/IMC_custom_dilated_unet.h5?dl=0_ then copy it in **_EXAMPLE/TRAINED_MODEL_**
 
 Then modify the file _**parameters/set_parameters_training_template.py**_ in order to match with your directory and run `sh run_training.sh`.
 

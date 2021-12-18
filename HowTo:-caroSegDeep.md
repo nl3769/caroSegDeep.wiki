@@ -60,14 +60,14 @@ To run the training, you need the generated dataset named _CUBS_wall.h5_ and _CU
   
 As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** for _IMC_ segmentation.\ 
   
-Once parameters are filled in, change the working directory, run:\
-1. `bash RUN/run_training_far_wall.sh`\
-2. `bash RUN/run_training_IMC.sh`\
+Once parameters are filled in, change the working directory, run: 
+1. `bash RUN/run_training_far_wall.sh`
+2. `bash RUN/run_training_IMC.sh`
 
 # Inference
 The far wall detection and the _IMC_ segmentation are done separately. You can easily merge them to give the method fully automatic, nevertheless, the analysis would be more difficult. Thus two different scripts are used:  
-1. `RUN/run_FW_detection.sh`\
-2. `RUN/run_IMC_segmentation.sh`\
+1. `RUN/run_FW_detection.sh`
+2. `RUN/run_IMC_segmentation.sh`
 
 
 The parameters are common for both codes, thus fill in according to your path three in:  
@@ -76,8 +76,8 @@ The parameters are common for both codes, thus fill in according to your path th
 The way to use them is described above.  
 
 ## How to detect the far wall?
-To run the far wall detection, modify the working directory in _**RUN/run_IMC_segmentation.sh**_ and enter in a terminal:\
-`bash RUN/run_IMC_segmentation.sh`\
+To run the far wall detection, modify the working directory in _**RUN/run_IMC_segmentation.sh**_ and enter in a terminal:  
+`bash RUN/run_IMC_segmentation.sh`  
 
 The script use the previous trained model named _CUBS_far_wall.h5_. If you do not train the model, you can download a pretrained one on the efollowing link: ADDLINK  and copy it in **_EXAMPLE/TRAINED_MODEL_**.
 Two results are saved:\

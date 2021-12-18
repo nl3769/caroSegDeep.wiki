@@ -61,13 +61,13 @@ To run the training, you need the generated dataset named _CUBS_wall.h5_ and _CU
 As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** for _IMC_ segmentation.\ 
   
 Once parameters are filled in, change the working directory, run:\
-`bash _RUN/run_training_far_wall.sh_`\
-`bash _RUN/run_training_IMC.sh_`\
+1. `bash RUN/run_training_far_wall.sh`\
+2. `bash RUN/run_training_IMC.sh`\
 
 # Inference
 The far wall detection and the _IMC_ segmentation are done separately. You can easily merge them to give the method fully automatic, nevertheless, the analysis would be more difficult. Thus two different scripts are used:  
-1. RUN/run_FW_detection.sh
-2. RUN/run_IMC_segmentation.sh
+1. `RUN/run_FW_detection.sh`\
+2. `RUN/run_IMC_segmentation.sh`\
 
 
 The parameters are common for both codes, thus fill in according to your path three in:  

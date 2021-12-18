@@ -124,4 +124,8 @@ Then the algorithm stores the segmentation result in **_.txt_** format for both 
 
 # Evaluation
 
-TODO
+Potential outliers for far wall detection are detected and saved in:  
+_**EXAMPLE/RESULTS/INFERENCE/EVALUATION/FW_OUTLIERS**_
+Two possibilities are offered to you:
+1. you consider those outliers for _IMC_ segmentation;
+2. you remove those outliers from the results folder, and non-detected far wall have to be manually acheived

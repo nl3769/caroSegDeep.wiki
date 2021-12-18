@@ -82,7 +82,7 @@ The way to use them is described above.
 To run the far wall detection, modify the working directory in _**RUN/run_IMC_segmentation.sh**_ and enter in a terminal:  
 `bash RUN/run_IMC_segmentation.sh`  
 
-The script uses the previous trained model named _CUBS_far_wall.h5_. If you do not train the model, you can download a pretrained one on the efollowing link: ADDLINK  and copy it in **_EXAMPLE/TRAINED_MODEL_**.
+The script uses the previous trained model named _CUBS_far_wall.h5_. If you do not train the model, you can download a pretrained one on the efollowing link: _https://www.dropbox.com/s/a31pg75ejsiepa2/FW_custom_dilated_unet.h5?dl=0_  then copy it in **_EXAMPLE/TRAINED_MODEL_**.
 Two results are saved:  
 1. **_EXAMPLE/RESULTS/INFERENCE/FAR_WALL_DETECTION_**: far wall detection position, saved in .txt file;
 2.  **_EXAMPLE/RESULTS/INFERENCE/IMAGES_FW_**: images on which the far wall detection is superimposed.

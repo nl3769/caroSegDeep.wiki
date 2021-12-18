@@ -54,7 +54,7 @@ You can easily change the interpolation method in the class _`CREATE_REFERENCES_
 
 # How to create the datasets
 
-Two datasets are needed to train both models _i_) far wall detection_ii_) _IMC_ segmentation. Those datasets will be stored in _.h5_ file name _CUBS_wall.h5_ and _CUBS_far_wall.h5_. To do that, fill in the variables according to your path tree in: **_SEGMENTATION/parameters/set_parameters_dataset_template.py_**.  
+Two datasets are needed to train both models _i_) far wall detection _ii_) _IMC_ segmentation. Those datasets will be stored in _.h5_ file name _CUBS_wall.h5_ and _CUBS_far_wall.h5_. To do that, fill in the variables according to your path tree in: **_SEGMENTATION/parameters/set_parameters_dataset_template.py_**.  
 Then run **_RUN/run_dataset.sh_**. The size of the generated datasets are 24.4Go (for _IMC_ segmentation) and 8.1Go (for far wall detection).
 
 # How to train the models?

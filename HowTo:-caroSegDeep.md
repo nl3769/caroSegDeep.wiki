@@ -17,9 +17,9 @@ All parameters are set in the folder _**parameters**_:
 
 # Prerequisites
 
-A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:\
+A file named _environment.yml_ is provided to install all the used libraries. For Linux users, you should install conda then move into the folder containing the _environment.yml_ file and run:  
 `conda env create --file envname.yml.
-That would install a conda environment named _caroSegDeep_. To activate it, open a terminal and enter conda activate _caroSegDeep_.\ 
+That would install a conda environment named _caroSegDeep_. To activate it, open a terminal and enter conda activate _caroSegDeep_.  
 
 To run the provided script located in folder **_RUN/_**, Linux users should add thoses lines in their _.bashrc_:
 
@@ -56,9 +56,9 @@ Then run **_RUN/run_dataset.sh_**. The size of the generated datasets are 24.4Go
 
 # How to train the models?
 
-To run the training, you need the generated dataset named _CUBS_wall.h5_ and _CUBS_far_wall.h5_. In the proposed folder arrangement, they are stored in **_caroSegDeep/EXAMPLE/DATA/DATASET_**.\
+To run the training, you need the generated dataset named _CUBS_wall.h5_ and _CUBS_far_wall.h5_. In the proposed folder arrangement, they are stored in **_caroSegDeep/EXAMPLE/DATA/DATASET_**.  
   
-As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** for _IMC_ segmentation.\ 
+As previously, fill in the variables according to your path tree in **_SEGMENTATION/parameters/set_parameters_far_wall_training_template.py_** for far wall detection and **_SEGMENTATION/parameters/set_parameters_caro_seg_deep_training_template.py_** for _IMC_ segmentation.  
   
 Once parameters are filled in, change the working directory, run: 
 1. `bash RUN/run_training_far_wall.sh`

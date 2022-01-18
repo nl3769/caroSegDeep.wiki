@@ -1,7 +1,7 @@
 # Overview
 
 The presented GIT is a demonstration of the developed algorithm and can be used as a public benchmark. It uses a convolutional neural network (_CNN_) named Dilated U-net, which aims to segment the intima-media complex (_IMC_) of the common carotid artery (_CCA_). Any advanced user can easily add their own architectures for training and evaluation. The repository provides codes to:
-* generate the dataset based on CUBS database (ADDLINK);
+* generate the dataset based on <a href="https://data.mendeley.com/datasets/fpv535fss7/1">CUBS database</a> ;
 * train a model for far wall (_FW_) detection;
 * train a model for _IMC_ segmentation;
 * _FW_ detection
@@ -82,7 +82,7 @@ How to use them is described above.
 To run the _FW_ detection, modify the working directory in _**RUN/run_IMC_segmentation.sh**_ and run:  
 `bash RUN/run_IMC_segmentation.sh`  
 
-The script uses the previous trained model named _CUBS_far_wall.h5_. If you do not train the model, you can download a pretrained one on the following link: _https://www.dropbox.com/s/a31pg75ejsiepa2/FW_custom_dilated_unet.h5?dl=0_  then copy it in **_EXAMPLE/TRAINED_MODEL_**.
+The script uses the previous trained model named _CUBS_far_wall.h5_. If you do not train the model, you can download a pretrained one by clicking <a href="https://www.dropbox.com/s/a31pg75ejsiepa2/FW_custom_dilated_unet.h5?dl=0">here</a>:  then copy it in **_EXAMPLE/TRAINED_MODEL_**.
 Two results are saved:  
 1. **_EXAMPLE/RESULTS/INFERENCE/FAR_WALL_DETECTION_**: _FW_ detection position, saved in .txt file;
 2.  **_EXAMPLE/RESULTS/INFERENCE/IMAGES_FW_**: image on which the _FW_ detection is superimposed.
@@ -92,7 +92,7 @@ Two results are saved:
 
 Two modes are proposed to segment the _IMC_ _i_) a semi-automatic method which means that a homemade GUI is used to detect the _FW_ _ii_) a fully automatic method which means that results of the far wall detection are used to initialize the methods for _IMC_ segmentation, if the _FW_ prediction doesn't exist in the searching directory then the homemade GUI is automatically used.
   
-The script uses the previous trained model named _CUBS_wall.h5_. If you do not train the model, you can download a pretrained one on the  following link: _https://www.dropbox.com/s/54z21vfm1lmqiyq/IMC_custom_dilated_unet.h5?dl=0_ then copy it in **_EXAMPLE/TRAINED_MODEL_**
+The script uses the previous trained model named _CUBS_wall.h5_. If you do not train the model, you can download a pretrained one by clicking  <a href="https://www.dropbox.com/s/54z21vfm1lmqiyq/IMC_custom_dilated_unet.h5?dl=0">here</a> then copy it in **_EXAMPLE/TRAINED_MODEL_**
 
 Then modify the file _**parameters/set_parameters_training_template.py**_ and run `sh run_training.sh`.
 
